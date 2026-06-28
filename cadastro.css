@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+form {
+    width: 400px;
+    height: 600px;
+    background-color: white;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #000000;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+}
+
+form h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.container {
+    flex: 1;
+    height: 100vh;
+    display: flex;
+}
+.lado-esquerdo {
+    background-color: blue;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lado-esquerdo img {
+    max-width: 100%;
+    height: auto;   
+}
+
+.lado-direito{
+    background-color: black;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-box {
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    padding: 20px 45px 20px 20px;
+}
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.cadastrar {
+    width: 100%;
+    height: 50px;
+    background-color: blue;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow: 0 0 10;
+}
+
+.cadastrar:hover {
+    background-color: transparent;
+    border: 2px solid blue;
+    transition: 0.5s;
+    color: blue;
+    
+}
+
+.lembrar-esqueci {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 400px;
+  padding: 14px;
+  background-color: white;
+  border: 2px solid blue;
+  border-radius: 15px;
+  color: #2B59C3;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-google:hover {
+  background-color: blue;
+  color: white;
+  border: blue;
+}
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
